@@ -2,47 +2,44 @@
 layout: project
 title: Torque Wrench 
 description: 
-image: 
+image: /assets/images/page-001-image-01.png
 technologies: Ansys Mechanical, 
 category: class
 ---
-5.1 The Baseline Design
-5.1.1 Results
+**5.1 The Baseline Design**
+*5.1.1 Results*
 Results from hand calculation of base design showing maximum normal stress (anywhere) and deflection of the load point.
 Deflection = 1.130 in
 
 Stress = 45.06 ksi
 
 Results from FEM calculation of base design. From the FEM find the maximum normal stress (anywhere) and deflection of the load point.
-<img src="images/page-001-image-01.png" alt="Page 1 image" width="269" />
+![Figures]({{ "/assets/images/page-001-image-01.png" | relative_url }})
 
 Deflection at loading point: 0.196 in
 
 Max Normal Stress: 1.3295e8 Pa : 19.283 Ksi
+![Figures]({{ "/assets/images/page-001-image-02.png" | relative_url }})
 
-<img src="images/page-001-image-02.png" alt="Page 1 image" width="320" />
-
-5.1.2 Questions
-How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
+*5.1.2* Questions
+1. How do the FEM and hand calculated maximum normal stresses compare? If they differ significantly, why?
 The FEA maximum normal stress (19.28 ksi) is significantly lower than the hand-calculated bending stress (45.06 ksi). This happens because applying the force across the bottom face and modeling the 3D drive head and fillets reduces the effective bending moment and increases local cross-sectional stiffness compared to a uniform beam with a tip load.
 
 2. How do the FEM and hand calculated displacements compare? If they differ, why?
 
 The FEA deflection at the load point (0.196 in) is much smaller than the hand-calculated deflection (1.130 in). Fixing all non-fillet drive faces and stiffening or shortening the effective lever arm increases stiffness relative to the simplified beam formula. There could also be oversimplifications from creating a custom material in ansys as alloy steel 4340 was not an option in premade material profiles.
 
-5.2 Your Design
-5.2.1 Results
+**5.2 Your Design**
+*5.2.1 Results*
 1. Image(s) of CAD model. Must show all key dimensions.
 
 %% 2. DESIGN PARAMETERS
 
 <table> <tbody> <tr><td>M = 600;</td><td>% Applied torque (in-lbf)</td></tr> <tr><td>L = 19;</td><td>% Handle length (in)</td></tr> <tr><td>h = 0.33;</td><td>% Beam depth (in)</td></tr> <tr><td>b = 0.80;</td><td>% Beam width (in)</td></tr> </tbody> </table>
+![Figures]({{ "/assets/images/page-003-image-01.png" | relative_url }})
+![Figures]({{ "/assets/images/page-003-image-02.png" | relative_url }})
+![Figures]({{ "/assets/images/page-004-image-01.png" | relative_url }})
 
-<img src="images/page-003-image-01.png" alt="Page 3 image" width="624" />
-
-<img src="images/page-003-image-02.png" alt="Page 3 image" width="624" />
-
-<img src="images/page-004-image-01.png" alt="Page 4 image" width="681" />
 
 2. Describe material used and its relevant mechanical properties.
 
@@ -64,23 +61,22 @@ cost = 0.889;% Material cost ($/lb)
 
 Diagram communicating how loads and boundary conditions were applied to your FEM model.
 Fixed support on all faces of drive not including fillets, force applied on bottom face
+![Figures]({{ "/assets/images/page-005-image-01.png" | relative_url }})
+![Figures]({{ "/assets/images/page-006-image-01.png" | relative_url }})
 
-<img src="images/page-005-image-01.png" alt="Page 5 image" width="624" />
-
-<img src="images/page-006-image-01.png" alt="Page 6 image" width="624" />
 
 4. Contour plot of maximum normal stress from FEM
-
-<img src="images/page-006-image-02.png" alt="Page 6 image" width="624" />
-
+![Figures]({{ "/assets/images/page-006-image-02.png" | relative_url }})
 Summarize results from FEM calculation showing maximum normal stress (anywhere) and load point deflection
-<img src="images/page-007-image-01.png" alt="Page 7 image" width="269" />
+
+![Figures]({{ "/assets/images/page-007-image-01.png" | relative_url }})
+
 
 Deflection at loading point: 0.196 in
 
 Max Normal Stress: 1.3295e8 Pa : 19.283 Ksi
+![Figures]({{ "/assets/images/page-007-image-02.png" | relative_url }})
 
-<img src="images/page-007-image-02.png" alt="Page 7 image" width="320" />
 
 Give weight in lb, cost in USD and summarize recyclability, machinability and corrosion resistance of your design.
 Volume: 5.016 in^3
