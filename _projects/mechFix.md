@@ -7,7 +7,7 @@ technologies: Ansys Mechanical, Matlab
 category: class
 ---
 ## 5.1 The Baseline Design
-For this project I was asked to design a torque wrench to meet these requirements and did hand calcs for these things in this way:
+For this project I was asked to design a torque wrench to meet these requirements and checked them with each design change via a matlab script I wrote:
 
 * **Design Requirements:** Static safety factor `Xo >= 2.0`, fracture safety factor `XK >= 2.0`, fatigue safety factor `XS >= 1.5`, and minimum tip deflection `delta >= 1.0 in` using normalized 4340 low alloy steel (`E = 29.7e6 psi`, `nu = 0.29`, `Su = 167 ksi`, `KIC = 51.9 ksi*sqrt(in)`, `S_fatigue = 68.5 ksi`, `rho = 0.285 lb/in^3`, cost = `$0.889/lb`) at baseline parameters `M = 600 in-lbf`, `L = 19 in`, `h = 0.33 in`, `b = 0.80 in`, crack depth `a = 0.04 in`, and geometry factor `Y = 1.12`.
 * **Beam Mechanics:** Computed tip load (`P = M/L`), moment of inertia (`I = b*h^3/12`), maximum bending stress (`sigma_max = M*(h/2)/I`), and tip deflection (`delta = P*L^3/(3*E*I)`) for a rectangular cantilever beam.
