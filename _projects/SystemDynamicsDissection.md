@@ -3,6 +3,7 @@ layout: project
 title: "SHOCKing Discoveries: Investigating the System Dynamics of a Shock Absorber"
 course: "MAE 3260: System Dynamics"
 authors: "Lydia Woodall & Emely Benavides"
+image: /assets/images/mae3260-shock-page-003-image-01.png
 category: class
 ---
 
